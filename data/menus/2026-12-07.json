@@ -1,0 +1,84 @@
+[
+  {
+    "name": "Turmeric Basmati Rice",
+    "description": "Toasted basmati rice with onions, parsley, and spices",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Roasted Eggplant With Peppers And Onions",
+    "description": "Roasted eggplants, peppers, and onions with spice blend",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Harissa Chickpeas",
+    "description": "Simmered chickpeas with garlic, tomatoes, onions, and harissaSIDES:\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tpita bread",
+    "station": "@spiced",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Lamb Shawarma",
+    "description": "Seared lamb with warm pita bread and cafe made tzatziki",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Roasted Broccolini Almandine",
+    "description": "Blanched broccolini roasted with shallots,, almonds, and lemon zest",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Linguini",
+    "description": "",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Breaded Eggplant Parmesan With Marinara Sauce",
+    "description": "Fried egg and panko crusted eggplant with cafe made marinara sauce",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Breaded Chicken Parmesan With Marinara Sauce",
+    "description": "Fried egg and panko breaded chicken cutlet with cafe made marinara sauce",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Delicata, Sage & Goat Cheese Pizza",
+    "description": "Cafe made alfredo sauce with mozzarella cheese, goat cheese, roasted delicata squash, and fried sage",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Chicken, Tomato, And Tarragon Pizza",
+    "description": "Cafe made pizza sauce with mozzarella cheese, parmesan cheese, onions, tomatoes, and tarragon on hand tossed dough",
+    "station": "@melted",
+    "dietary": []
+  }
+]
