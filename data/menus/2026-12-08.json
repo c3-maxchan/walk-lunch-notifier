@@ -1,0 +1,85 @@
+[
+  {
+    "name": "Steamed Jasmine Rice",
+    "description": "",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Garlic-Ginger-Sesame Green Beans",
+    "description": "Sauteed green beans tossed with a garlic-ginger sesame oil",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Miso Roasted Kabocha And Edamame",
+    "description": "Roasted kabocha squash with edamame, maple syrup, ginger, and rice vinegar glaze",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Chicken Tsukune With Ginger Scallion Glaze",
+    "description": "Seared chicken patty with cafe made ginger and scallion soy glaze",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Farro Currant Pilaf",
+    "description": "Steamed farro with onions, parsley and currants",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Sauteed Zucchini",
+    "description": "Sauteed zucchini with olive oil, chili flakes and spices",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Griddled Halloumi & Tomato Stack",
+    "description": "Seared halloumi cheese stacked with America Fresh Heirloom tomatoes, olive oil, and fresh basil",
+    "station": "@charred",
+    "dietary": [
+      "V",
+      "F2F"
+    ]
+  },
+  {
+    "name": "Seared Pork Medallions And Tarragon Mustard Sauce",
+    "description": "Seared pork medallions with a spicy paprika rub",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheese with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Basil Pesto, Artichoke And Broccoli Pizza",
+    "description": "Cafe made pesto with mozzarella cheese, artichoke hearts, broccoli, and parmesan cheese on hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Sausage And Balsamic Onion Pizza",
+    "description": "Garlic oil brushed hand tossed dough with Italian pork sausage, caramelized onions, and balsamic reduction and micro greens",
+    "station": "@melted",
+    "dietary": []
+  }
+]
