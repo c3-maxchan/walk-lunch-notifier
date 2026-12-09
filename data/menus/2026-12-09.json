@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Cilantro Lime Rice",
+    "description": "Steamed jasmine rice with fresh lime juice and zest and chopped cilantro",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Latin Succotash",
+    "description": "Roasted corn and zucchini tossed with black beans, cumin, onions, peppers, garlic, and lime juice",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Heart Of Palm Tacos",
+    "description": "Roasted hearts of palm in warm corn tortilla with chipotle-soy and lime dressed cabbage slaw, and avocado lime crema",
+    "station": "@spiced",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Fried Fish Tacos",
+    "description": "Fried egg and panko breaded fish in a warm corn tortillas with a chipotle-soy and lime dressed cabbage slaw, and avocado lime crema",
+    "station": "@spiced",
+    "dietary": [
+      "SW"
+    ]
+  },
+  {
+    "name": "Preserved Lemon And Herb Acini De Pepe Pasta",
+    "description": "Blanched acini de pepe pasta with parsley, mint, cilantro, preserved lemons, tomatoes, and olive oil",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Roasted Summer Squash",
+    "description": "Roasted summer squash and zucchini with garlic, oregano and lemon juice",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Farro And Vegetable Cakes With Persimmon Chimichurri",
+    "description": "Seared mixed vegetable and farro cakes with cafe made persimmon chimichurri",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Grilled Citrus Chicken With Persimmon Chimichurri",
+    "description": "Seared citrus marinated airline chicken breast with cafe made persimmon chimichurri",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Piquillo Pepper And Black Garlic Fig Panini",
+    "description": "Grilled balsamic marinated eggplant with cafe made fig and black garlic spread with baby arugula, piquillo peppers, Havarti cheese, and pickled red onions on a telera roll",
+    "station": "@bites",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Black Garlic And Cherry Roasted Pork Panini",
+    "description": "Seared herb marinated pork with cafe made cherry and black garlic spread with baby arugula, Havarti cheese, and pickled red onions on a telera roll",
+    "station": "@bites",
+    "dietary": []
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Paneer Spinach, And Pickled Onion Pizza",
+    "description": "Cafe made tikka masala sauce with shredded mozzarella, paneer cheese, wilted spinach, and pickled red onions on hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Buffalo Chicken Pizza",
+    "description": "Buffalo chicken, cilantro, scallions, arugula, and blue cheese drizzle with café made white sauce and mozzarella cheese",
+    "station": "@melted",
+    "dietary": []
+  }
+]
