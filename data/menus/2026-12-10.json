@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Ginger Cilantro Rice",
+    "description": "Steamed jasmine rice with ginger, cilantro, cafe made vegetable stock, and seasoned with vinegar",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Charred Cabbage, Carrots & Herbs",
+    "description": "Charred cabbage with steamed carrots, fresh herbs, and lime juice",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Five-Spice Tofu & Mushroom",
+    "description": "Roasted tofu and seared mushrooms with a soy sauce, five spice, and ginger-garlic glaze",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Vietnamese Lemongrass Pork With Caramelized Pear",
+    "description": "Grilled pork with a lemongrass and soy marinade with caramelized pears",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Brussels Sprouts With Cider Mustard",
+    "description": "Roasted brussels sprouts with cafe made cider and grain mustard glaze",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Butternut Squash Ravioli",
+    "description": "Eggs, flour, ricotta cheese, and butternut squash puree tossed in herb oil",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Lentil-Mushroom Bourguignon",
+    "description": "Sautéed mushrooms and simmered lentils with carrots, onions, and tomato in a red wine sauce",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Lemon Chive Seared Barramundi Filet With Delicata And Pomegranate Relish",
+    "description": "Seared lemon and chive marinated barramundi with cafe made delicata and pomegranate relish",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Sesame-Sichuan Mushroom & Eggplant Bao",
+    "description": "King oyster mushrooms and eggplant tossed in a spicy fermented soy bean glaze with Chinese five-spice, prickly ash, pickled cucumber and carrot slaw, scallions and toasted sesame seeds.",
+    "station": "@bites",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Sesame-Sichuan Five Spice Chicken Bao",
+    "description": "Spicy fermented soy bean sauce-glazed chicken, Chinese five-spice, prickly ash, pickled cucumber and carrot slaw, scallions and toasted sesame seeds in steamed bao buns.",
+    "station": "@bites",
+    "dietary": []
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Thai Peanut Vegetable Pizza",
+    "description": "Cafe made peanut sauce with mozzarella cheese, fresh vegetables and scallions",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Italian Sausage And Caramelized Fennel",
+    "description": "Cafe made pizza sauce with mozzarella cheese, caramelized fennel, roasted peppers, and Italian sausage on hand tossed dough",
+    "station": "@melted",
+    "dietary": []
+  }
+]
