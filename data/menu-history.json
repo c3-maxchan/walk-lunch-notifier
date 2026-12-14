@@ -28,6 +28,9 @@
     "2026-11-04",
     "2026-12-02"
   ],
+  "artichoke and roasted red peppers pizza": [
+    "2026-12-14"
+  ],
   "asparagus goat cheese pizza": [
     "2026-10-29"
   ],
@@ -327,6 +330,9 @@
     "2026-11-09",
     "2026-12-07"
   ],
+  "chile cherry relish pork chop": [
+    "2026-12-14"
+  ],
   "chile colorado pork with roasted pumpkin": [
     "2026-10-14",
     "2026-11-18"
@@ -340,6 +346,9 @@
   "chili soya and apple glazed chicken": [
     "2026-11-16"
   ],
+  "chili-crisp eggplant & paneer": [
+    "2026-12-14"
+  ],
   "chimichurri portobello steak": [
     "2026-08-10",
     "2026-10-05",
@@ -348,7 +357,8 @@
   "cider glazed brussels sprouts": [
     "2026-08-28",
     "2026-09-18",
-    "2026-11-06"
+    "2026-11-06",
+    "2026-12-14"
   ],
   "cilantro lime rice": [
     "2026-08-19",
@@ -1316,6 +1326,9 @@
     "2026-11-30",
     "2026-12-11"
   ],
+  "roasted cauliflower steak with lemon herb puree": [
+    "2026-12-14"
+  ],
   "roasted delicata, corn & poblano": [
     "2026-09-23"
   ],
@@ -1348,7 +1361,8 @@
     "2026-09-23",
     "2026-09-30",
     "2026-10-06",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-14"
   ],
   "roasted grape ricotta pizza": [
     "2026-09-21"
@@ -1608,6 +1622,9 @@
     "2026-10-05",
     "2026-11-23"
   ],
+  "sesame-ginger-scallion rice": [
+    "2026-12-14"
+  ],
   "sesame-roasted delicata & bok choy": [
     "2026-10-12",
     "2026-11-16"
@@ -1651,10 +1668,14 @@
   ],
   "shrimp and bacon white pizza": [
     "2026-08-07",
-    "2026-10-28"
+    "2026-10-28",
+    "2026-12-14"
   ],
   "shrimp and pesto": [
     "2026-10-30"
+  ],
+  "sichuan-style chili-garlic chicken & broccoli": [
+    "2026-12-14"
   ],
   "sicilian-style pizza with pepperoni and basil marinated mushroom": [
     "2026-10-26"
@@ -1904,7 +1925,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
   ],
   "thyme and lemon zest seared scallops": [
     "2026-08-18"
@@ -2033,6 +2055,9 @@
   ],
   "wok charred chinese long beans": [
     "2026-09-21"
+  ],
+  "wok fired green beans": [
+    "2026-12-14"
   ],
   "wok-charred green beans & eggplant": [
     "2026-09-24"
