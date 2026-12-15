@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Sesame Furikake Rice",
+    "description": "Steamed jasmine rice fluffed with sesame furikake seasoning",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Ginger Cabbage And Carrots",
+    "description": "Stir fried cabbage and carrots with garlic, ginger, and soy sauce",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Miso Glazed Shiitake Mushrooms And Tofu",
+    "description": "Roasted shiitakes and tofu tossed in a cafe made miso glaze with fresh scallions",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Pork Katsu",
+    "description": "Fried pork cutlet with eggs, flour and panko breading with cafe made tonkatsu sauce",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Garlic Sauteed Broccoli Rabe",
+    "description": "Sauteed broccoli rabe with garlic, and red chili flakes",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Parmesan Sweet Corn Polenta",
+    "description": "Simmered corn meal with sweet corn, parmesan cheese, and butter",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Crispy Eggplant Milanese With Whipped Ricotta",
+    "description": "Fried panko and egg breaded eggplant with whipped ricotta cheese",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Chicken Saltimbocca",
+    "description": "Fried egg and panko breaded airline chicken breast with provolone cheese, prosciutto, lemon and sage",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Nachos",
+    "description": "Tortilla chips with refried beans, café made white cheddar cheese sauce, cotija cheese, sour cream, pico de gallo, pickled jalapenos and salsa",
+    "station": "@bites",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Beef Nachos",
+    "description": "Tortilla chips with seasoned minced beef with kidney and pinto beans, café made white cheddar cheese sauce, cotija cheese, sour cream, pico de gallo, pickled jalapenos and salsa",
+    "station": "@bites",
+    "dietary": []
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Feta Cheese And Spinach Pizza",
+    "description": "",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Chicken, Tomato, And Tarragon Pizza",
+    "description": "Cafe made pizza sauce with roasted chicken breast, tarragon, parmesan cheese, tomatoes, and mozzarella cheese on hand tossed dough",
+    "station": "@melted",
+    "dietary": []
+  }
+]
