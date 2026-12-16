@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Calabacitas",
+    "description": "Roasted mixed vegetables with cilantro",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Cilantro Lime Rice",
+    "description": "Steamed jasmine rice with cilantro and lime juice",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Portobello",
+    "description": "Simmered eggplants and mushrooms with onions tomatoes, and chipotle salsa",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Beef Barbacoa",
+    "description": "Simmered beef with cafe made tomato and ancho chili salsa",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Braised Cabbage And Apples",
+    "description": "Sauteed onions with vinegar marinated reg cabbage braised with apples, lemon, and spices",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Warm German Potato Salad",
+    "description": "Steamed potatoes with apple cider vinegar, celery, onions, shallots, chives, and Dijon mustard",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Crispy Potato & Sauerkraut Cakes With Mustard Cream",
+    "description": "Seared potato and sauerkraut cakes with cafe made Dijon mustard cream",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Bratwurst With Caramelized Onion & Mustard Jus",
+    "description": "Seared bratwurst with cafe made onion mustard jus",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Lemon Ricotta Ravioli With Clams",
+    "description": "Blanched cheese filled raviolis with white wine and butter steamed clams tossed in a parsley, white wine, and olive oil emulsion",
+    "station": "@bites",
+    "dietary": [
+      "SW"
+    ]
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Spicy Bbq Broccoli Pizza",
+    "description": "Hand tossed dough with cafe made BBQ sauce, mozzarella cheese, blanched broccoli, red peppers, jalapenos, spicy honey drizzle",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Buffalo Chicken And Bacon",
+    "description": "Hand tossed dough with grilled buffalo chicken, crispy bacon, cafe made alfredo sauce, and mozzarella cheese",
+    "station": "@melted",
+    "dietary": []
+  }
+]
