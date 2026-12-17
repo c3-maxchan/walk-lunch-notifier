@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Tofu Ramen",
+    "description": "Blanched ramen noodles with cafe made sesame soy broth, mushrooms, Bok choy, and roasted tofu",
+    "station": "@spiced",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "White Chicken Ramen",
+    "description": "Blanched ramen noodles with cafe made sesame soy broth, mushrooms, bok choy, and roasted chicken",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Creamy Roasted Tomato Basil Soup",
+    "description": "Sauteed onions and garlic with roasted tomatoes, cafe made vegetable stock, cream, and basil",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Shaved Brussels Sprout & Apple Slaw",
+    "description": "Apple and brussels sprout slaw tossed with Dijon, apple cider vinegar, and honey",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Grilled Three-Cheese Sandwich With Sundried Tomato Pesto",
+    "description": "Havarti, cheddar, and provolone cheese with cafe made sundried tomato and basil pesto on griddled sourdough",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Bbq Pulled Pork & Sharp Cheddar Grilled Cheese",
+    "description": "Braised BBQ pulled pork with sharp cheddar cheese on griddled sourdough",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Pork Pozole",
+    "description": "Guajillo chili sauce, hominy, tomato, onions, cabbage, radish, garlic, and lime wedges",
+    "station": "@bites",
+    "dietary": []
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Roasted Fennel And Dill Pizza",
+    "description": "",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Pepperoncini And Shrimp Pizza",
+    "description": "Hand tossed dough with cafe made alfredo sauce, mozzarella cheese, poached shrimp, pepperoncini peppers, and balsamic drizzle",
+    "station": "@melted",
+    "dietary": [
+      "SW"
+    ]
+  }
+]
