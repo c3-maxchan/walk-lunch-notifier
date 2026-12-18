@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Naan Or Lachcha Paratha",
+    "description": "",
+    "station": "@spiced",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Saffron Basmati Rice",
+    "description": "Steamed basmati rice with saffron",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Yellow Dal Tadka",
+    "description": "Simmered yellow lentils with onions, tomatoes, garlic, ginger, chilies, and spices",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Paneer Jalfrezi",
+    "description": "",
+    "station": "@spiced",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Lamb Roganjosh",
+    "description": "Seared lamb simmered in a garam masala with tomatoes, garlic, ginger, onions, cloves, spices and fenugreek",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Charred Romanesco And Carrots",
+    "description": "Roasted Romanesco and carrots tossed with fresh lemon juice",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Lemon-Herb Farro Pilaf",
+    "description": "Steamed farro with lemon, fresh herbs, onions, and cafe made vegetable stock",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Crispy Chickpea Panisse With Herb Pistou",
+    "description": "Fried chickpea flour panisse with cafe made herb pistou",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Meyer Lemon Garlic-Butter Barramundi",
+    "description": "Seared barramundi  with cafe made Meyer lemon-garlic butter and fresh micro greens",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Hearty Turkey Soup",
+    "description": "Oven roasted turkey breast with sauteed onions, carrots, celery, and garlic, cafe made turkey stock, cream, flour, butter, potatoes and green peas",
+    "station": "@bites",
+    "dietary": []
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Feta Cheese And Spinach Pizza",
+    "description": "",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Pepperoni Pizza",
+    "description": "Cafe made pizza sauce with mozzarella cheese, and beef pepperoni on hand tossed dough",
+    "station": "@melted",
+    "dietary": []
+  }
+]
