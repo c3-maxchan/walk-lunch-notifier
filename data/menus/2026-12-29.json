@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Jollof Rice",
+    "description": "Jasmine rice with pepper, onions, garlic, vegetable stock, tomatoes, and spices",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Charred Okra, Tomatoes, And Peppers",
+    "description": "Roasted okra with charred peppers, tomatoes, garlic, red onions, and lemon juice",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Peanut Sweet Potato, Lentils, And Chickpeas",
+    "description": "Simmered chickpeas with tomatoes, onions garlic, ginger, spinach, lentils, and peanut butter",
+    "station": "@spiced",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Yassa Seared Shrimp",
+    "description": "Seared shrimp with a Dijon and lemon marinade and caramelized onion sauce",
+    "station": "@spiced",
+    "dietary": [
+      "SW"
+    ]
+  },
+  {
+    "name": "Charred Broccoli",
+    "description": "Charred broccoli tossed with lemon juices, lemon zest, garlic, and spices",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Creamy Parmesan Polenta",
+    "description": "Simmered coarse cornmeal with cafe made vegetable stock, milk, and parmesan cheese",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Vegetarian Eggplant Moussaka",
+    "description": "Roasted eggplant married with simmered lentils, squash, onions, and topped with buttery potatoes and feta cheese",
+    "station": "@charred",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Chicken With Mushroom Marsala",
+    "description": "Seared chicken simmered in a cafe made mushroom marsala sauce",
+    "station": "@charred",
+    "dietary": []
+  },
+  {
+    "name": "Cream Of Cauliflower",
+    "description": "Sauteed onions, carrots, celery, and garlic with roasted cauliflower, cafe made vegetable stock and cream",
+    "station": "@bites",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Cherry And Baba Ganoush Pizza",
+    "description": "Cafe made baba ganoush with mozzarella cheese, black garlic, cherries, feta cheese, and micro arugula on hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Bacon Cheddar Potato Pizza",
+    "description": "Cafe made pizza sauce with mozzarella and cheddar cheese with roasted potatoes, crispy bacon, and green onions, on hand tossed dough",
+    "station": "@melted",
+    "dietary": []
+  }
+]
