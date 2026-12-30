@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Taqueria Bar",
+    "description": "Spanish rice, \t\t\t\t\t\t\t\tpinto beans , \t\t\t\t\t\t\t\ttofu fajitas, \t\t\t\t\t\t\t\tpico de gallo , \t\t\t\t\t\t\t\tsalsa verde , \t\t\t\t\t\t\t\ttortilla corn , \t\t\t\t\t\t\t\t12\" flour tortilla, \t\t\t\t\t\t\t\tsour cream, \t\t\t\t\t\t\t\tcotija cheese, \t\t\t\t\t\t\t\tpollo asado, \t\t\t\t\t\t\t\tlime wedges",
+    "station": "@spiced",
+    "dietary": []
+  },
+  {
+    "name": "Roasted Zucchini And Squash",
+    "description": "Char roasted zucchini, squash, red onions, and bell peppers with garlic, parsley, and sherry vinegar",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Crispy Paprika Potatoes",
+    "description": "Roasted potatoes with paprika, sherry vinegar, lemon juice, and parsley",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Artichoke And Roasted Red Pepper Braised White Beans",
+    "description": "Simmered cannellini beans with roasted red peppers, artichoke hearts, cafe made vegetable stock with herbs and spices",
+    "station": "@charred",
+    "dietary": [
+      "VG"
+    ]
+  },
+  {
+    "name": "Seared Shrimp",
+    "description": "Seared shrimp with cafe made almond romesco sauce",
+    "station": "@charred",
+    "dietary": [
+      "SW"
+    ]
+  },
+  {
+    "name": "Jambalaya",
+    "description": "Jasmine rice with roasted okra, yellow squash and creole blackening seasoning and creole sauce with celery, bell peppers, onions, garlic, butter, thyme, oregano, fire roasted tomatoes, and vegetable stock",
+    "station": "@bites",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Three Cheese Pizza",
+    "description": "Jack, cheddar, and mozzarella cheeses with cafe made pizza sauce on a hand tossed dough",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Roasted Pumpkin, Poblano & Pepita Pizza",
+    "description": "Hand tossed dough with roasted pumpkin, fire roasted poblano chilies, mozzarella cheese, and toasted pepitas",
+    "station": "@melted",
+    "dietary": [
+      "V"
+    ]
+  },
+  {
+    "name": "Pepperoni And Cheese Pizza",
+    "description": "Hand tossed dough with cafe made pizza sauce, shredded mozzarella cheese, and beef pepperoni",
+    "station": "@melted",
+    "dietary": []
+  }
+]
